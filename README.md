@@ -7,9 +7,9 @@ Open `index.html` in a browser.
 
 ## Personalise before publishing
 Search in `index.html` and replace:
-- `YOUR_EMAIL@example.com` with your professional email address
-- `YOUR_USERNAME` with your GitHub username
-- `YOUR_PROFILE` with your LinkedIn profile slug
+- `mdzeeshansiddiqui@gmail.com` with your professional email address
+- `aamirz16` with your GitHub username
+- `in/md-aamir-zeeshan-siddiqui-8bab4a71` with your LinkedIn profile slug
 - Add institution names, passing years and exact employment dates/designation
 - Add real project repository links, screenshots, dashboards and measurable findings
 
